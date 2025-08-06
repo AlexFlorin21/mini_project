@@ -1,0 +1,146 @@
+/* ===== reset & body ===== */
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background: linear-gradient(
+    to right,
+    #0056b3 0%,    /* dark blue */
+    #ff7f7f 50%,   /* pinkish   */
+    #b30000 100%   /* dark red  */
+  );
+}
+
+/* ===== header & logo ===== */
+header {
+  display: flex;
+  flex-direction: column;    /* stack children vertically */
+  align-items: center;       /* center them horizontally */
+  background: #fff;
+  padding: 1rem;
+}
+header .logo {
+  height: 50px;
+  margin-bottom: 0.5rem;
+}
+header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #345498;
+  text-align: center;        /* redundant with flex, but safe */
+}
+
+/* ===== main container for index ===== */
+.main-container {
+  max-width: 1200px;
+  margin: 2rem auto 4rem;
+  padding: 0 1rem;
+}
+
+/* ===== filter section ===== */
+.filter {
+  display: flex;                /* turn into a flex row */
+  justify-content: center;      /* center it horizontally */
+  align-items: center;          /* align label & select on baseline */
+  margin-bottom: 1.5rem;        /* a little more breathing room */
+}
+
+.filter label {
+  font-weight: bold;
+  margin-right: 0.5rem;         /* space between “Show:” and the dropdown */
+}
+.filter select {
+  padding: 0.4rem 0.8rem;
+  font-size: 1rem;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* ===== table styling ===== */
+.table-container {
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+thead th {
+  background: #345498;
+  color: #fff;
+  padding: 0.75rem 1rem;
+  text-align: left;
+}
+tbody td {
+  padding: 0.6rem 1rem;
+  border-top: 1px solid #eee;
+}
+tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+tbody tr:hover {
+  background: #f1f1f1;
+}
+
+/* ===== forms for login/register ===== */
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+form {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 320px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+form h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #345498;
+}
+.input-group {
+  margin-bottom: 1rem;
+}
+.input-group label {
+  display: block;
+  margin-bottom: 0.3rem;
+  font-size: 0.9rem;
+  color: #555;
+}
+.input-group input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+form button {
+  width: 100%;
+  padding: 0.7rem;
+  background: #345498;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+form button:hover {
+  opacity: 0.9;
+}
+form p {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
+form a {
+  color: #345498;
+  text-decoration: none;
+}

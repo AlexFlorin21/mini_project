@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Bond Tracker</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+
+  <header>
+    <img src="1.jpg" alt="Logo" class="logo">
+    <h1>Deutsche Bank Bond Tracker</h1>
+  </header>
+
+  <div class="main-container">
+
+
+    <div class="filter">
+      <label for="statusFilter">Show:</label>
+      <select id="statusFilter">
+        <option value="all">All Bonds</option>
+        <option value="OPEN">OPEN</option>
+        <option value="REDEEMED">REDEEMED</option>
+      </select>
+    </div>
+
+    <div class="table-container">
+      <table id="bondTable">
+        <thead>
+          <tr>
+            <th>ISIN</th>
+            <th>Issuer</th>
+            <th>Counterparty</th>
+            <th>Maturity Date</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>DE000001</td><td>BMW</td><td>Ilie Florin-Alexandru</td><td>2025-08-03</td><td>OPEN</td>
+          </tr>
+          <tr>
+            <td>DE000002</td><td>Siemens</td><td>Ilie George-Critian</td><td>2025-07-28</td><td>OPEN</td>
+          </tr>
+          <tr>
+            <td>DE000003</td><td>Volkswagen</td><td>Popescu Stefan</td><td>2025-08-01</td><td>REDEEMED</td>
+          </tr>
+          <tr>
+            <td>DE000004</td><td>BASF</td><td>Client D</td><td>2025-08-10</td><td>OPEN</td>
+          </tr>
+          <tr>
+            <td>DE000005</td><td>SAP</td><td>Client E</td><td>2025-07-27</td><td>OPEN</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
